@@ -1,0 +1,75 @@
+:root {
+    --plum: #4a1e36;
+    --plum-deep: #2e1022;
+    --petal: #f6e3e6;
+    --petal-shade: #e9cbd1;
+    --rose: #c98a98;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+    background: radial-gradient(circle at 50% 30%, var(--plum), var(--plum-deep));
+    font-family: Fraunces, Georgia, serif;
+    color: var(--petal);
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(1.2rem, 4vw, 1.7rem);
+    font-weight: 400;
+    margin-bottom: 1.8rem;
+}
+
+.time {
+    display: flex;
+    justify-content: center;
+    gap: clamp(0.5rem, 2.5vw, 1.2rem);
+}
+
+.card {
+    position: relative;
+    width: clamp(5rem, 26vw, 10rem);
+    aspect-ratio: 4 / 5;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: linear-gradient(var(--petal) 50%, var(--petal-shade) 50%);
+    color: var(--plum);
+    font-size: clamp(2.8rem, 14vw, 5.8rem);
+    font-weight: 600;
+    font-variant-numeric: lining-nums tabular-nums;
+    box-shadow: 0 8px 0 var(--rose), 0 24px 40px rgba(0, 0, 0, 0.35);
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 50% 0 auto 0;
+    height: 2px;
+    background: rgba(74, 30, 54, 0.25);
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2.4rem;
+    font-size: clamp(1rem, 3.5vw, 1.25rem);
+}
+
+#period {
+    padding: 0.25rem 1rem;
+    border: 1px solid var(--rose);
+    border-radius: 999px;
+}
