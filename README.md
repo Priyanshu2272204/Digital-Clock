@@ -10,7 +10,7 @@
 
 <br>
 
-<img src="Preview.mp4" alt="Digital Clock preview: three pink cards showing hours, minutes and seconds on a plum background" width="850">
+<img src="preview.png" alt="Digital Clock preview: three pink cards showing hours, minutes and seconds on a plum background" width="850">
 
 </div>
 
